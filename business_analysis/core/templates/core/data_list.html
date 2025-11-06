@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>業務データ一覧</title>
+</head>
+<body>
+    <h1>業務データ一覧</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>日付</th>
+                <th>担当者</th>
+                <th>分類</th>
+                
+                <th>数値</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in operational_data %}
+            <tr>
+                <td>{{ item.entry_date }}</td>
+                <td>{{ item.person_name }}</td>
+                <td>{{ item.category }}</td>
+                <td>{{ item.value }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

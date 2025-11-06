@@ -1,0 +1,22 @@
+# 環境変数
+.env
+
+# 仮想環境
+**/venv
+**/env
+**/.venv
+
+# Pythonのコンパイル済みファイル
+*.pyc
+__pycache__/
+
+# OSやエディタの一時ファイル（macOSやIDEなど）
+.DS_Store
+.vscode/
+
+# ログファイルやテスト結果
+*.log
+/tests/*.xml
+
+#batファイル
+fdr_open.bat
